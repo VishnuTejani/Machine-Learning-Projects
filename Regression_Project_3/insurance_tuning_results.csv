@@ -1,0 +1,21 @@
+Model,Search,CV Score,Best Parameters
+Random Forest Regressor,GridSearchCV,0.8430088489614906,"{'randomforestregressor__max_depth': 5, 'randomforestregressor__n_estimators': 200}"
+Random Forest Regressor,RandomizedSearchCV,0.842912987776377,"{'randomforestregressor__n_estimators': 100, 'randomforestregressor__max_depth': 5}"
+Gradient Boosting Regressor,GridSearchCV,0.8417350763760234,"{'gradientboostingregressor__learning_rate': 0.1, 'gradientboostingregressor__n_estimators': 50}"
+Ada Boost Regressor,GridSearchCV,0.8300052296299398,"{'adaboostregressor__learning_rate': 0.01, 'adaboostregressor__n_estimators': 50}"
+Ada Boost Regressor,RandomizedSearchCV,0.8300052296299398,"{'adaboostregressor__n_estimators': 50, 'adaboostregressor__learning_rate': 0.01}"
+Decision Tree Regressor,RandomizedSearchCV,0.8274798999895516,"{'decisiontreeregressor__min_samples_split': 10, 'decisiontreeregressor__max_depth': 5}"
+Decision Tree Regressor,GridSearchCV,0.8274798999895516,"{'decisiontreeregressor__max_depth': 5, 'decisiontreeregressor__min_samples_split': 10}"
+Polynomial Regression,GridSearchCV,0.8226240368091032,{'pipeline__polynomialfeatures__degree': 2}
+Polynomial Regression,RandomizedSearchCV,0.8226240368091032,{'pipeline__polynomialfeatures__degree': 2}
+Gradient Boosting Regressor,RandomizedSearchCV,0.8189363335843396,"{'gradientboostingregressor__n_estimators': 200, 'gradientboostingregressor__learning_rate': 0.1}"
+SVR,GridSearchCV,0.8116387104602177,"{'svr__C': 10000, 'svr__epsilon': 1, 'svr__kernel': 'rbf'}"
+KNeighbors Regressor,GridSearchCV,0.7300772694596842,"{'kneighborsregressor__n_neighbors': 5, 'kneighborsregressor__weights': 'distance'}"
+KNeighbors Regressor,RandomizedSearchCV,0.7285654786957192,"{'kneighborsregressor__weights': 'distance', 'kneighborsregressor__n_neighbors': 7}"
+Lasso,GridSearchCV,0.7258604360428369,{'lasso__alpha': 10}
+Lasso,RandomizedSearchCV,0.7258604360428369,{'lasso__alpha': 10}
+Ridge,RandomizedSearchCV,0.7258203568019764,{'ridge__alpha': 1}
+Ridge,GridSearchCV,0.7258203568019764,{'ridge__alpha': 1}
+Linear Regression,RandomizedSearchCV,0.725757353610811,{'linearregression__fit_intercept': True}
+Linear Regression,GridSearchCV,0.725757353610811,{'linearregression__fit_intercept': True}
+SVR,RandomizedSearchCV,0.6385141958690504,"{'svr__kernel': 'linear', 'svr__epsilon': 1, 'svr__C': 1000}"
